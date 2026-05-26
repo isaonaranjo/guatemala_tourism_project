@@ -1,0 +1,8 @@
+country,country_iso3,year,indicator_code,indicator_name,value,source,last_updated
+Costa Rica,CRI,2019,ST.INT.ARVL,"International tourism, number of arrivals",3366000.0,World Bank World Development Indicators,2026-04-08
+El Salvador,SLV,2019,ST.INT.ARVL,"International tourism, number of arrivals",2639000.0,World Bank World Development Indicators,2026-04-08
+Guatemala,GTM,2019,ST.INT.ARVL,"International tourism, number of arrivals",2560000.0,World Bank World Development Indicators,2026-04-08
+Panama,PAN,2019,ST.INT.ARVL,"International tourism, number of arrivals",2494000.0,World Bank World Development Indicators,2026-04-08
+Honduras,HND,2019,ST.INT.ARVL,"International tourism, number of arrivals",2315000.0,World Bank World Development Indicators,2026-04-08
+Belize,BLZ,2019,ST.INT.ARVL,"International tourism, number of arrivals",1674000.0,World Bank World Development Indicators,2026-04-08
+Nicaragua,NIC,2019,ST.INT.ARVL,"International tourism, number of arrivals",1455000.0,World Bank World Development Indicators,2026-04-08

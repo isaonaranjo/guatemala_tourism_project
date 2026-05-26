@@ -1,0 +1,29 @@
+dataset,variable,type,definition,why_it_matters
+monthly_visitors,year,integer,Calendar year of the tourism observation,Used to compare 2024 and 2025
+monthly_visitors,month,text,Month name in Spanish,Used to explain seasonality in a readable way
+monthly_visitors,month_number,integer,Month number from 1 to 12,Used to sort months correctly
+monthly_visitors,tourists,integer,Non-resident visitors who stayed overnight,Shows the core tourism segment
+monthly_visitors,cruise_excursionists,integer,Cruise visitors counted as excursionists,Shows cruise-related same-day tourism
+monthly_visitors,day_visitors,integer,Same-day non-resident visitors excluding cruise excursionists,Shows short-visit demand
+monthly_visitors,total_excursionists,integer,Cruise excursionists plus day visitors,Used to compare same-day demand with overnight tourism
+monthly_visitors,total_nonresident_visitors,integer,Total tourists plus total excursionists,Main monthly demand metric
+monthly_visitors,monthly_change_abs,integer,Absolute change versus previous month,Shows month-to-month movement
+monthly_visitors,monthly_change_pct,float,Percent change versus previous month,Shows seasonality intensity
+origin_visitors,origin,text,Country region or visitor segment of residence,Used to identify source markets
+origin_visitors,category_level,text,Whether origin is a total region country country group or segment,Helps avoid mixing totals with subcategories
+origin_visitors,year,integer,Calendar year of the origin-market observation,Used for 2024 versus 2025 comparison
+origin_visitors,tourists,integer,Overnight visitors from the origin,Shows deeper tourism demand by market
+origin_visitors,excursionists,integer,Same-day visitors from the origin,Shows short-stay demand by market
+origin_visitors,total_visitors,integer,Tourists plus excursionists from the origin,Main origin-market metric
+origin_visitors,share_of_total,float,Origin share of all non-resident visitors,Shows market concentration
+origin_visitors,previous_year_total,integer,Previous year total visitors for the same origin,Used for growth comparison
+origin_visitors,absolute_change,integer,Change in total visitors versus previous year,Shows which markets added the most visitors
+origin_visitors,relative_change,float,Percent growth versus previous year,Shows growth speed by market
+world_bank,country,text,Country name,Used for regional comparison
+world_bank,country_iso3,text,Three-letter country code,Useful for filtering and merging
+world_bank,year,integer,Calendar year,Used for historical trend analysis
+world_bank,indicator_code,text,World Bank indicator identifier,Identifies the metric being analyzed
+world_bank,indicator_name,text,World Bank indicator name,Readable label for the metric
+world_bank,value,float,Indicator value,Main value used in regional charts
+world_bank,source,text,Data source name,Supports citation and reproducibility
+world_bank,last_updated,date,World Bank API last-updated date,Shows when the data was retrieved or updated
