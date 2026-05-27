@@ -1,0 +1,23 @@
+dataset,column,missing_values,strategy
+monthly_visitors,year,0,No treatment needed
+monthly_visitors,month,0,No treatment needed
+monthly_visitors,month_number,0,No treatment needed
+monthly_visitors,tourists,0,No treatment needed
+monthly_visitors,cruise_excursionists,0,No treatment needed
+monthly_visitors,day_visitors,0,No treatment needed
+monthly_visitors,total_excursionists,0,No treatment needed
+monthly_visitors,total_nonresident_visitors,0,No treatment needed
+monthly_visitors,monthly_change_abs,2,Documented structural missing value; recompute if used for modeling
+monthly_visitors,monthly_change_pct,2,Documented structural missing value; recompute if used for modeling
+monthly_visitors,source,0,No treatment needed
+origin_visitors,origin,0,No treatment needed
+origin_visitors,category_level,0,No treatment needed
+origin_visitors,year,0,No treatment needed
+origin_visitors,tourists,0,No treatment needed
+origin_visitors,excursionists,0,No treatment needed
+origin_visitors,total_visitors,0,No treatment needed
+origin_visitors,share_of_total,0,No treatment needed
+origin_visitors,previous_year_total,0,No treatment needed
+origin_visitors,absolute_change,0,No treatment needed
+origin_visitors,relative_change,0,No treatment needed
+origin_visitors,source,0,No treatment needed

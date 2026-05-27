@@ -1,6 +1,6 @@
 dataset,variable,type,definition,why_it_matters
 monthly_visitors,year,integer,Calendar year of the tourism observation,Used to compare 2024 and 2025
-monthly_visitors,month,text,Month name in Spanish,Used to explain seasonality in a readable way
+monthly_visitors,month,text,Month name in English,Used to explain seasonality in a readable way
 monthly_visitors,month_number,integer,Month number from 1 to 12,Used to sort months correctly
 monthly_visitors,tourists,integer,Non-resident visitors who stayed overnight,Shows the core tourism segment
 monthly_visitors,cruise_excursionists,integer,Cruise visitors counted as excursionists,Shows cruise-related same-day tourism
@@ -27,3 +27,12 @@ world_bank,indicator_name,text,World Bank indicator name,Readable label for the 
 world_bank,value,float,Indicator value,Main value used in regional charts
 world_bank,source,text,Data source name,Supports citation and reproducibility
 world_bank,last_updated,date,World Bank API last-updated date,Shows when the data was retrieved or updated
+modeling_monthly_features,time_index,integer,Sequential month index starting in January 2024,Used as the trend variable in the forecasting model
+modeling_monthly_features,tourist_share,float,Tourists divided by total non-resident visitors,Used to understand the visitor type mix
+modeling_monthly_features,excursionist_share,float,Excursionists divided by total non-resident visitors,Used to understand same-day visitor intensity
+forecast_2026_monthly,predicted_visitors,integer,Forecasted non-resident visitors for each month of 2026,Main output of the regression forecasting model
+forecast_2026_monthly,selected_model,text,Model selected after validation,Shows which algorithm performed best
+forecast_2026_monthly,selected_alpha,float,Regularization hyperparameter selected during validation,Documents hyperparameter adjustment
+market_cluster_assignments,cluster,integer,K-means cluster identifier,Groups origin markets with similar demand behavior
+market_cluster_assignments,cluster_label,text,Readable interpretation of the market segment,Connects clustering output to business action
+market_cluster_assignments,excursionist_share,float,Excursionists divided by total visitors for each origin,Identifies short-stay conversion opportunities

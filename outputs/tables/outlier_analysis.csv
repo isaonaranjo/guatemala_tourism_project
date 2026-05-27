@@ -1,0 +1,38 @@
+dataset,record,value,outlier_rule,is_outlier,strategy
+monthly_visitors,2024-January,258790,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2024-February,237274,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2024-March,313891,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2024-April,238084,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2024-May,216677,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2024-June,228321,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2024-July,259216,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2024-August,282021,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2024-September,208268,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2024-October,220638,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2024-November,251253,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2024-December,322849,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2025-January,279639,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2025-February,229077,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2025-March,282000,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2025-April,312062,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2025-May,250631,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2025-June,257496,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2025-July,283091,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2025-August,290521,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2025-September,220474,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2025-October,267881,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2025-November,318808,1.5 IQR on total_nonresident_visitors,False,Keep as valid seasonality unless source check shows an error
+monthly_visitors,2025-December,370164,1.5 IQR on total_nonresident_visitors,True,Keep as valid seasonality unless source check shows an error
+origin_visitors,North America,830202,1.5 IQR on 2025 origin-market total_visitors,False,"Treat as business concentration, not an error; keep for market strategy"
+origin_visitors,Canada,41447,1.5 IQR on 2025 origin-market total_visitors,False,"Treat as business concentration, not an error; keep for market strategy"
+origin_visitors,United States,670103,1.5 IQR on 2025 origin-market total_visitors,False,"Treat as business concentration, not an error; keep for market strategy"
+origin_visitors,Mexico,118652,1.5 IQR on 2025 origin-market total_visitors,False,"Treat as business concentration, not an error; keep for market strategy"
+origin_visitors,Central America,2083281,1.5 IQR on 2025 origin-market total_visitors,True,"Treat as business concentration, not an error; keep for market strategy"
+origin_visitors,Belize,87549,1.5 IQR on 2025 origin-market total_visitors,False,"Treat as business concentration, not an error; keep for market strategy"
+origin_visitors,El Salvador,1539421,1.5 IQR on 2025 origin-market total_visitors,False,"Treat as business concentration, not an error; keep for market strategy"
+origin_visitors,Honduras,264590,1.5 IQR on 2025 origin-market total_visitors,False,"Treat as business concentration, not an error; keep for market strategy"
+origin_visitors,Rest of Central America,191721,1.5 IQR on 2025 origin-market total_visitors,False,"Treat as business concentration, not an error; keep for market strategy"
+origin_visitors,South America,132932,1.5 IQR on 2025 origin-market total_visitors,False,"Treat as business concentration, not an error; keep for market strategy"
+origin_visitors,Europe,185161,1.5 IQR on 2025 origin-market total_visitors,False,"Treat as business concentration, not an error; keep for market strategy"
+origin_visitors,Rest of the world,52403,1.5 IQR on 2025 origin-market total_visitors,False,"Treat as business concentration, not an error; keep for market strategy"
+origin_visitors,Cruise visitors,77865,1.5 IQR on 2025 origin-market total_visitors,False,"Treat as business concentration, not an error; keep for market strategy"

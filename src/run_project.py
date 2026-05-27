@@ -41,12 +41,17 @@ def main() -> None:
         print("World Bank raw data already exists; skipping download.")
 
     run_step("analyze_tourism.py")
+    run_step("model_tourism.py")
+    run_step("build_report_docx.py")
 
     print("\nProject pipeline complete.")
     print(f"Figures: {PROJECT_ROOT / 'outputs' / 'figures'}")
     print(f"Tables: {PROJECT_ROOT / 'outputs' / 'tables'}")
     print(f"Presentation: {PROJECT_ROOT / 'deliverables' / 'Exploring_Guatemala_Tourism_Data_Science.pptx'}")
+    print(f"Full rubric presentation: {PROJECT_ROOT / 'deliverables' / 'Guatemala_Tourism_Full_CRISP_DM_Project.pptx'}")
     print(f"Notebook: {PROJECT_ROOT / 'notebooks' / 'guatemala_tourism_analysis.ipynb'}")
+    print(f"Full notebook: {PROJECT_ROOT / 'notebooks' / 'guatemala_tourism_full_project.ipynb'}")
+    print(f"Word report: {PROJECT_ROOT / 'deliverables' / 'Final_Project_Report_CRISP_DM.docx'}")
 
 
 if __name__ == "__main__":

@@ -16,6 +16,9 @@ This topic is also useful for class because it lets us practice the full data sc
 - selecting reliable datasets
 - cleaning and combining CSV/API data
 - exploring trends with Pandas
+- preparing data for modeling
+- applying forecasting and clustering techniques
+- tuning and evaluating model hyperparameters
 - creating visualizations
 - translating results into recommendations
 
@@ -65,9 +68,13 @@ The full variable dictionary is saved in `data/processed/data_dictionary.csv`.
 - `data/raw/inguat_origin_visitors_2024_2025.csv`: INGUAT visitor origin dataset by country/region of residence.
 - `data/raw/world_bank_tourism_indicators.csv`: dataset downloaded from the World Bank API.
 - `data/processed/data_dictionary.csv`: variable names, definitions, and analytical use.
-- `notebooks/guatemala_tourism_analysis.ipynb`: Jupyter notebook explaining the full project.
+- `notebooks/guatemala_tourism_analysis.ipynb`: Jupyter notebook explaining the first analysis.
+- `notebooks/guatemala_tourism_full_project.ipynb`: complete notebook following the required CRISP-DM project structure.
 - `src/fetch_worldbank_data.py`: downloads comparable historical data from the World Bank.
 - `src/analyze_tourism.py`: cleans data, calculates metrics, and generates tables/figures.
+- `src/model_tourism.py`: forecasting, k-means segmentation, hyperparameter tuning, outlier analysis, and missing-value strategy.
+- `src/build_report_docx.py`: builds the Word version of the final project report.
+- `src/run_project.py`: runs the complete local project pipeline.
 - `outputs/tables/`: tables ready to explain in class.
 - `outputs/figures/`: exported charts.
 - `deliverables/`: final presentation, final report, speaker notes, and submission checklist.
@@ -78,6 +85,8 @@ The full variable dictionary is saved in `data/processed/data_dictionary.csv`.
 pip install -r requirements.txt
 python src/fetch_worldbank_data.py
 python src/analyze_tourism.py
+python src/model_tourism.py
+python src/build_report_docx.py
 ```
 
 If `matplotlib` is not installed, the script generates fallback charts with `Pillow`.
@@ -97,10 +106,14 @@ python src/run_project.py --refresh-worldbank
 ## Final deliverables
 
 - `deliverables/Exploring_Guatemala_Tourism_Data_Science.pptx`
+- `deliverables/Guatemala_Tourism_Full_CRISP_DM_Project.pptx`
 - `deliverables/Final_Project_Report.md`
+- `deliverables/Final_Project_Report_CRISP_DM.docx`
 - `deliverables/Presentation_Speaker_Notes.md`
+- `deliverables/Presentation_Speaker_Notes_Full_CRISP_DM.md`
 - `deliverables/Submission_Checklist.md`
 - `notebooks/guatemala_tourism_analysis.ipynb`
+- `notebooks/guatemala_tourism_full_project.ipynb`
 
 ## Main insights
 
@@ -109,6 +122,8 @@ python src/run_project.py --refresh-worldbank
 - El Salvador was the largest origin market in 2025 with 1.54M visitors, 46% of the total.
 - Seasonality is clear: December was the 2025 peak with 370,164 visitors; September was the lowest month with 220,474.
 - Central America explains most recent growth: +265,698 visitors versus 2024.
+- The selected forecasting model was linear regression with seasonal features because it had the lowest validation RMSE.
+- K-means segmentation selected `k=3`, separating high-volume markets, growth/short-stay opportunity markets, and secondary niche markets.
 
 ## Conclusions
 
@@ -117,6 +132,7 @@ python src/run_project.py --refresh-worldbank
 - Seasonality matters: December was the strongest month in 2025, while September was the weakest month.
 - Tourists remain the dominant visitor type: 76% of 2025 non-resident visitors were tourists, while 24% were excursionists.
 - The best next step is to add destination-level visitor data if available, so the project can move from demand analysis to attraction-level planning.
+- The deployment proposal is a repeatable monthly tourism dashboard that refreshes the data, reruns the model, and updates market recommendations.
 
 ## Sources
 

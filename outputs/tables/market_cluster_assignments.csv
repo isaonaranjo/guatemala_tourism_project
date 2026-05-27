@@ -1,0 +1,9 @@
+origin,category_level,total_visitors,share_of_total,relative_change,excursionist_share,cluster,cluster_label,selected_k
+El Salvador,Country,1539421,0.46,0.11,0.3747168578316133,2,Core high-volume market,3
+United States,Country,670103,0.2,0.02,0.02954172716731607,2,Core high-volume market,3
+Honduras,Country,264590,0.08,0.29,0.2831323935144941,1,Growth opportunity market,3
+Belize,Country,87549,0.03,0.46,0.6581343019337742,1,Growth opportunity market,3
+Cruise visitors,Segment,77865,0.02,0.55,1.0,1,Growth opportunity market,3
+Rest of Central America,Country group,191721,0.06,0.12,0.018485194631782643,0,Secondary niche market,3
+Mexico,Country,118652,0.04,0.07,0.02750058996055692,0,Secondary niche market,3
+Canada,Country,41447,0.01,0.05,0.041498781576471154,0,Secondary niche market,3

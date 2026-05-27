@@ -1,0 +1,13 @@
+year,month_number,month,time_index,predicted_visitors,selected_model,selected_alpha
+2026,1,January,24,299900,Linear regression,0.0
+2026,2,February,25,302689,Linear regression,0.0
+2026,3,March,26,303473,Linear regression,0.0
+2026,4,April,27,302630,Linear regression,0.0
+2026,5,May,28,300978,Linear regression,0.0
+2026,6,June,29,299549,Linear regression,0.0
+2026,7,July,30,299317,Linear regression,0.0
+2026,8,August,31,300932,Linear regression,0.0
+2026,9,September,32,254015,Linear regression,0.0
+2026,10,October,33,309801,Linear regression,0.0
+2026,11,November,34,315858,Linear regression,0.0
+2026,12,December,35,386151,Linear regression,0.0
